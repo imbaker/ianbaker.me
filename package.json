@@ -29,7 +29,7 @@
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@playwright/test": "^1.65.2",
-    "@typescript-eslint/parser": "^8.74.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "eslint": "^10.15.0",
     "eslint-plugin-astro": "^3.2.3",
     "eslint-plugin-tailwindcss": "^4.4.0",
